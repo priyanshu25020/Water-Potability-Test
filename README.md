@@ -24,7 +24,7 @@ Water-Potability-Test/
 │   ├── missing_values.png
 │   ├── model_comparison.csv
 │   ├── potability_distribution.png
-│   └── VOIS ALML Internship Project Whole As Well As Output.pdf
+│   └── VOIS ALML Internship Project Whole  code As Well As Output.pdf
 ├── docs/
 │   ├── Certificate of Introduction to ML.pdf
 │   ├── Major_Project_WaterQualityPrediction.docx
