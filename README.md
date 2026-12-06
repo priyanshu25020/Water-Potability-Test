@@ -7,7 +7,7 @@ A Machine Learning binary classification project that analyses 9 physical and ch
 ## Project Structure
 
 ```text
-Water-Quality-Prediction/
+Water-Potability-Test/
 ├── dataset/
 │   └── water_potability.csv
 ├── notebook/
@@ -15,18 +15,22 @@ Water-Quality-Prediction/
 ├── models/
 │   └── best_water_quality_model.joblib
 ├── outputs/
-│   ├── missing_values.png
-│   ├── potability_distribution.png
-│   ├── correlation_heatmap.png
-│   ├── feature_boxplots_by_potability.png
 │   ├── confusion_matrices_all.png
 │   ├── confusion_matrix_best.png
+│   ├── correlation_heatmap.png
+│   ├── feature_boxplots_by_potability.png
 │   ├── feature_importance_decision_tree.png
 │   ├── feature_importance_random_forest.png
-│   └── model_comparison.csv
+│   ├── missing_values.png
+│   ├── model_comparison.csv
+│   ├── potability_distribution.png
+│   └── VOIS ALML Internship Project Whole As Well As Output.pdf
 ├── docs/
+│   ├── Certificate of Introduction to ML.pdf
 │   ├── Major_Project_WaterQualityPrediction.docx
-│   └── VOIS_Major_Project_PPT_Submission_Template.pptx
+│   ├── Offer letter PRIYANSHU BHARADAVA_271.pdf
+│   ├── STU695f6de51ebdf1767861733 (Priyanshu Bharadava).pptx
+│   └── VOIS_Certificate.png
 ├── README.md
 └── requirements.txt
 ```
